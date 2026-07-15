@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LogiSpeed — Delivery at the Speed of Business</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles/colors.css">
+<link rel="stylesheet" href=" styles/header.css">
+<link rel="stylesheet" href=" styles/footer.css">
+<link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+
+<site-header active="Home"></site-header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__inner">
+      <span class="hero__badge"><span class="hero__badge-dot"></span> Real-time global network active</span>
+      <h1 class="hero__title">Delivery at the Speed of <span class="hero__title-accent">Business</span></h1>
+      <p class="hero__subtitle">
+        Enterprise-grade logistics infrastructure designed for precision, visibility, and
+        unprecedented velocity. From local fulfillment to global freight.
+      </p>
+
+      <form class="hero__tracker" id="tracker-form" novalidate>
+        <label for="tracking-input" class="sr-only">Tracking or reference number</label>
+        <span class="hero__tracker-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </span>
+        <input id="tracking-input" type="text" placeholder="Enter tracking or reference number...">
+        <button type="submit">Track Shipment
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </button>
+      </form>
+      <p class="hero__tracker-msg" id="tracker-msg" role="status" aria-live="polite"></p>
+
+      <p class="hero__trusted-label">TRUSTED BY</p>
+      <div class="hero__trusted-logos" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGINEERED FOR RELIABILITY -->
+  <section class="section reliability" id="services">
+    <div class="section__head">
+      <h2>Engineered for Reliability</h2>
+      <p>Our core infrastructure is built on three uncompromising pillars, ensuring your cargo moves efficiently and predictably.</p>
+    </div>
+
+    <div class="reliability__grid">
+      <article class="card">
+        <span class="card__icon card__icon--rust">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+        </span>
+        <h3>Hyper-Velocity Routing</h3>
+        <p>Dynamic, AI-driven route optimization reduces transit times by up to 24%. We bypass bottlenecks before they form.</p>
+      </article>
+
+      <article class="card">
+        <span class="card__icon card__icon--rust">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"></path></svg>
+        </span>
+        <h3>Chain of Custody</h3>
+        <p>End-to-end cryptographic logging and physical security protocols guarantee asset integrity.</p>
+      </article>
+
+      <article class="card">
+        <span class="card__icon card__icon--rust">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 0 20 15.3 15.3 0 0 1 0-20z"></path></svg>
+        </span>
+        <h3>Borderless Network</h3>
+        <p>Seamless customs clearance and localized fulfillment centers across 140+ countries.</p>
+      </article>
+
+      <article class="card card--stat">
+        <span class="card-stat__label">ON-TIME DELIVERY RATE</span>
+        <span class="card-stat__value">99.98%</span>
+        <p class="card-stat__desc">Our predictive models continuously refine operations, setting industry benchmarks for reliability.</p>
+        <div class="card-stat__bars" aria-hidden="true">
+          <span style="--h:38%"></span>
+          <span style="--h:52%"></span>
+          <span style="--h:64%"></span>
+          <span style="--h:78%"></span>
+          <span style="--h:100%" class="peak"></span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FRICTIONLESS LOGISTICS -->
+  <section class="section process" id="tracking">
+    <div class="section__head">
+      <h2>Frictionless Logistics</h2>
+      <p>From label creation to final mile delivery, the process is streamlined for maximum efficiency.</p>
+    </div>
+
+    <ol class="process__steps">
+      <li class="process__step">
+        <span class="process__num">1</span>
+        <h4>Book &amp; Label</h4>
+        <p>Generate digital waybills and schedule precise pickup windows via API or dashboard.</p>
+      </li>
+      <li class="process__step">
+        <span class="process__num">2</span>
+        <h4>Induction</h4>
+        <p>Automated sorting facilities scan and route packages into the optimal transit stream.</p>
+      </li>
+      <li class="process__step process__step--active">
+        <span class="process__num">3</span>
+        <h4>In Transit</h4>
+        <p>Real-time GPS telemetry and condition monitoring provide constant visibility.</p>
+      </li>
+      <li class="process__step">
+        <span class="process__num">4</span>
+        <h4>Final Mile</h4>
+        <p>Precision delivery with digital proof of receipt and instant notification.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="support">
+    <div class="cta__inner">
+      <h2>Ready to Accelerate?</h2>
+      <p>Integrate LogiSpeed into your supply chain today and experience the difference of a truly synchronized network.</p>
+      <div class="cta__actions">
+        <a href="ship.html" class="btn btn--primary">Start Shipping Now
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path></svg>
+        </a>
+        <a href="#" class="btn btn--ghost">Contact Sales</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<site-footer variant="default"></site-footer>
+
+<script src="components/header.js"></script>
+<script src="components/footer.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>

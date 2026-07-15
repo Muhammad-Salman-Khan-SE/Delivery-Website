@@ -1,0 +1,179 @@
+@import url('colors.css');
+
+/* ==========================================================================
+   site-header — custom element styles (light DOM)
+   ========================================================================== */
+
+site-header {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.ls-header {
+  background: var(--neutral-000);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.ls-header__bar {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.ls-header__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--text-primary);
+  text-decoration: none;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.ls-header__brand svg {
+  color: var(--brand-rust-500);
+  flex-shrink: 0;
+}
+
+.ls-header__nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.ls-header__nav a {
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-decoration: none;
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.ls-header__nav a:hover {
+  color: var(--text-primary);
+}
+
+.ls-header__nav a.is-active {
+  color: var(--brand-rust-600);
+  border-bottom-color: var(--brand-rust-500);
+}
+
+.ls-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.ls-header__cta {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--neutral-000);
+  background: var(--brand-rust-500);
+  border: none;
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.ls-header__cta:hover {
+  background: var(--brand-rust-600);
+}
+
+.ls-header__toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  color: var(--text-primary);
+}
+
+.ls-header__toggle svg {
+  width: 26px;
+  height: 26px;
+  display: block;
+}
+
+/* Mobile drawer */
+@media (max-width: 860px) {
+  .ls-header__nav {
+    z-index: 999;
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: min(78vw, 320px);
+    background: var(--neutral-000);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 84px 28px 28px;
+    box-shadow: -12px 0 32px rgba(var(--shadow-color), 0.18);
+    transform: translateX(100%);
+    transition: transform 0.28s ease;
+  }
+
+  .ls-header__nav a {
+    width: 100%;
+    padding: 14px 4px;
+    border-bottom: 1px solid var(--border-subtle);
+    font-size: 1rem;
+  }
+
+  .ls-header__actions {
+  display: none;
+}
+
+.ls-header__nav [data-mobile-cta] {
+  display: inline-flex !important;
+  margin-top: 16px;
+  align-items: center;
+  justify-content: center;
+}
+
+  .ls-header.is-open .ls-header__nav {
+    transform: translateX(0);
+  }
+
+  .ls-header__toggle {
+    display: inline-flex;
+  }
+
+  .ls-header__scrim {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 14, 26, 0.4);
+    z-index: 998;
+  }
+
+  .ls-header.is-open .ls-header__scrim {
+    display: block;
+  }
+
+  .ls-header__actions .ls-header__cta {
+    padding: 8px 14px;
+    font-size: 0.84rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .ls-header__brand span.ls-header__brand-text {
+    font-size: 1.05rem;
+  }
+}

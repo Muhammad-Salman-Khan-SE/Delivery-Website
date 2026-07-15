@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — LogiSpeed</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles/colors.css">
+<link rel="stylesheet" href="styles/header.css">
+<link rel="stylesheet" href="styles/footer.css">
+<link rel="stylesheet" href="styles/pricing.css">
+</head>
+<body>
+
+<site-header active="Pricing"></site-header>
+
+<main>
+  <section class="pricing-hero">
+    <h1>Delivery Solutions for Every Need</h1>
+    <p>Reliable, transparent, and built for speed. Choose the service tier that fits your timeline and budget.</p>
+  </section>
+
+  <section class="tiers">
+    <article class="tier">
+      <h2 class="tier__name">Standard</h2>
+      <p class="tier__desc">Cost-effective delivery within 3-5 business days.</p>
+      <span class="tier__label">STARTING FROM</span>
+      <p class="tier__price"><strong>$8</strong> / shipment</p>
+      <ul class="tier__features">
+        <li class="is-included">Basic Tracking</li>
+        <li class="is-included">$50 Included Insurance</li>
+        <li class="is-excluded">Signature Confirmation</li>
+      </ul>
+      <a href="ship.html" class="btn btn--outline">Select Standard</a>
+    </article>
+
+    <article class="tier tier--featured">
+      <span class="tier__badge">MOST POPULAR</span>
+      <h2 class="tier__name">Express</h2>
+      <p class="tier__desc">Next business day delivery for urgent shipments.</p>
+      <span class="tier__label">STARTING FROM</span>
+      <p class="tier__price"><strong>$24</strong> / shipment</p>
+      <ul class="tier__features">
+        <li class="is-included">Real-time GPS Tracking</li>
+        <li class="is-included">$500 Included Insurance</li>
+        <li class="is-included">Signature Confirmation</li>
+      </ul>
+      <a href="ship.html" class="btn btn--primary">Select Express</a>
+    </article>
+
+    <article class="tier">
+      <h2 class="tier__name">Courier</h2>
+      <p class="tier__desc">Same-day dedicated delivery for critical items.</p>
+      <span class="tier__label">STARTING FROM</span>
+      <p class="tier__price"><strong>$85</strong> / shipment</p>
+      <ul class="tier__features">
+        <li class="is-included">Direct point-to-point delivery</li>
+        <li class="is-included">Up to $5,000 Insurance</li>
+        <li class="is-included">White-glove handling</li>
+      </ul>
+      <a href="ship.html" class="btn btn--outline">Select Courier</a>
+    </article>
+  </section>
+
+  <section class="comparison">
+    <h2>Detailed Feature Comparison</h2>
+
+    <div class="comparison__table" role="table" aria-label="Feature comparison across service tiers">
+      <div class="comparison__row comparison__row--head" role="row">
+        <span role="columnheader">FEATURE</span>
+        <span role="columnheader">STANDARD</span>
+        <span role="columnheader">EXPRESS</span>
+        <span role="columnheader">COURIER</span>
+      </div>
+      <div class="comparison__row" role="row">
+        <span role="rowheader" data-label="Feature">Delivery Speed</span>
+        <span data-label="Standard">3-5 Business Days</span>
+        <span data-label="Express">Next Business Day</span>
+        <span data-label="Courier">Same Day</span>
+      </div>
+      <div class="comparison__row" role="row">
+        <span role="rowheader" data-label="Feature">Tracking</span>
+        <span data-label="Standard">Basic Updates</span>
+        <span data-label="Express">Real-time GPS</span>
+        <span data-label="Courier">Live Driver Contact</span>
+      </div>
+      <div class="comparison__row" role="row">
+        <span role="rowheader" data-label="Feature">Included Insurance</span>
+        <span data-label="Standard">Up to $50</span>
+        <span data-label="Express">Up to $500</span>
+        <span data-label="Courier">Up to $5,000</span>
+      </div>
+      <div class="comparison__row" role="row">
+        <span role="rowheader" data-label="Feature">Signature Requirement</span>
+        <span data-label="Standard">Optional (Fee)</span>
+        <span data-label="Express">Included</span>
+        <span data-label="Courier">Mandatory Photo &amp; Sign</span>
+      </div>
+      <div class="comparison__row" role="row">
+        <span role="rowheader" data-label="Feature">Weight Limit (Base)</span>
+        <span data-label="Standard">10 lbs</span>
+        <span data-label="Express">50 lbs</span>
+        <span data-label="Courier">150 lbs</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="custom-cta">
+    <h2>Need a Custom Solution?</h2>
+    <p>For freight, high-volume shipping, or specialized handling, our enterprise team can build a custom quote tailored to your exact specifications.</p>
+    <button type="button" class="btn btn--dark" id="quote-btn">Get a Quote</button>
+    <p class="custom-cta__msg" id="quote-msg" role="status" aria-live="polite"></p>
+  </section>
+</main>
+
+<site-footer variant="pricing"></site-footer>
+
+<script src="components/header.js"></script>
+<script src="components/footer.js"></script>
+<script src="js/pricing.js"></script>
+</body>
+</html>

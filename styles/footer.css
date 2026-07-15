@@ -1,0 +1,146 @@
+@import url('colors.css');
+
+/* ==========================================================================
+   site-footer — custom element styles (light DOM)
+   ========================================================================== */
+
+site-footer {
+  display: block;
+}
+
+.ls-footer {
+  background: var(--neutral-100);
+  border-top: 1px solid var(--border-subtle);
+  padding: 48px 24px 20px;
+}
+
+.ls-footer__grid {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 32px;
+}
+
+.ls-footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.ls-footer__brand svg {
+  color: var(--brand-rust-500);
+}
+
+.ls-footer__tagline {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  max-width: 30ch;
+  margin: 0 0 16px;
+}
+
+.ls-footer__social {
+  display: flex;
+  gap: 14px;
+}
+
+.ls-footer__social a {
+  color: var(--text-muted);
+  display: inline-flex;
+}
+
+.ls-footer__social svg {
+  width: 18px;
+  height: 18px;
+}
+
+.ls-footer__col h4 {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 14px;
+}
+
+.ls-footer__col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ls-footer__col a {
+  font-family: var(--font-body);
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ls-footer__col a:hover {
+  color: var(--brand-rust-600);
+}
+
+.ls-footer__bottom {
+  max-width: 1180px;
+  margin: 36px auto 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-strong);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ls-footer__bottom p {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.ls-footer__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.ls-footer__status .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--success-500);
+  display: inline-block;
+}
+
+@media (max-width: 780px) {
+  .ls-footer__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 20px;
+  }
+  .ls-footer__brand-col {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .ls-footer__grid {
+    grid-template-columns: 1fr;
+  }
+  .ls-footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

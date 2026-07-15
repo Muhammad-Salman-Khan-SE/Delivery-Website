@@ -1,0 +1,57 @@
+/* ==========================================================================
+   colors.css — single source of truth for color tokens.
+   Import this file first in every other stylesheet:
+   @import url('../colors.css');
+   ========================================================================== */
+
+:root {
+  /* Brand */
+  --brand-rust-600: #b8541f;
+  --brand-rust-500: #c8611f;
+  --brand-rust-400: #d97e3f;
+  --brand-rust-050: #fdf1e9;
+
+  /* Ink / navy (dark surfaces + headings) */
+  --ink-900: #10182a;
+  --ink-800: #161f36;
+  --ink-700: #1c2740;
+
+  /* Neutrals */
+  --neutral-000: #ffffff;
+  --neutral-050: #f6f8fc;
+  --neutral-100: #eef1f8;
+  --neutral-200: #e2e7f2;
+  --neutral-300: #cdd4e3;
+  --neutral-400: #9aa4bb;
+  --neutral-500: #6b7590;
+  --neutral-600: #4b5570;
+  --neutral-700: #333d55;
+
+  /* Text */
+  --text-primary: #131a2c;
+  --text-secondary: #5b6785;
+  --text-muted: #8790a8;
+  --text-on-dark: #f4f6fb;
+  --text-on-dark-muted: #aab3c8;
+
+  /* Feedback */
+  --success-500: #1f9d6b;
+  --success-050: #e7f7f0;
+  --danger-500: #c23b3b;
+
+  /* Borders / dividers */
+  --border-subtle: #e4e8f2;
+  --border-strong: #cdd4e3;
+
+  /* Shadows (as raw values for box-shadow composition) */
+  --shadow-color: 33, 42, 70;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* Font stacks */
+  --font-display: 'Sora', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}

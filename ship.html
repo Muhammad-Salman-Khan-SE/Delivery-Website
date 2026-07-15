@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ship a Package — LogiSpeed</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles/colors.css">
+<link rel="stylesheet" href=" styles/header.css">
+<link rel="stylesheet" href="styles/footer.css">
+<link rel="stylesheet" href="styles/ship.css">
+</head>
+<body>
+
+<site-header active="Ship"></site-header>
+
+<main class="ship">
+  <!--==============
+   Step indicator
+   =================-->
+  <ol class="stepper" aria-label="Shipment progress">
+    
+    <li class="stepper__item is-active" data-step="1">
+      <span class="stepper__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+      </span>
+      <span class="stepper__label">Shipment Info</span>
+    </li>
+
+    <li class="stepper__item" data-step="2">
+      <span class="stepper__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+      </span>
+      <span class="stepper__label">Address</span>
+    </li>
+
+    <li class="stepper__item" data-step="3">
+      <span class="stepper__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+      </span>
+      <span class="stepper__label">Payment</span>
+    </li>
+
+    <li class="stepper__item" data-step="4">
+      <span class="stepper__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+      </span>
+      <span class="stepper__label">Confirmation</span>
+    </li>
+
+  </ol>
+
+  <!--=================
+        Shipment Grid
+  ==================-->
+
+  <div class="ship__layout">
+
+    <!--===============
+          Shipment Form
+    ================-->
+
+
+    <form id="ship-form" class="ship__form" novalidate>
+      <fieldset class="panel">
+        <legend><span class="panel__icon">📍</span> Where are you shipping from?</legend>
+        <div class="field">
+          <label for="from-name">Full Name</label>
+          <input type="text" id="from-name" placeholder="Sender's Name" required>
+        </div>
+        <div class="field">
+          <label for="from-street">Street Address</label>
+          <input type="text" id="from-street" placeholder="123 Logistics Way" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="from-city">City</label>
+            <input type="text" id="from-city" placeholder="City" required>
+          </div>
+          <div class="field field--sm">
+            <label for="from-state">State</label>
+            <input type="text" id="from-state" placeholder="NY" required>
+          </div>
+          <div class="field field--sm">
+            <label for="from-zip">ZIP</label>
+            <input type="text" id="from-zip" placeholder="10001" required>
+          </div>
+        </div>
+      </fieldset>
+
+      <!--===============
+          Destination Details
+      =================-->
+
+      <fieldset class="panel">
+        <legend><span class="panel__icon">🚚</span> Where is it going?</legend>
+        <div class="field">
+          <label for="to-name">Full Name</label>
+          <input type="text" id="to-name" placeholder="Recipient's Name" required>
+        </div>
+        <div class="field">
+          <label for="to-street">Street Address</label>
+          <input type="text" id="to-street" placeholder="456 Delivery Avenue" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="to-city">City</label>
+            <input type="text" id="to-city" placeholder="City" required>
+          </div>
+          <div class="field field--sm">
+            <label for="to-state">State</label>
+            <input type="text" id="to-state" placeholder="CA" required>
+          </div>
+          <div class="field field--sm">
+            <label for="to-zip">ZIP</label>
+            <input type="text" id="to-zip" placeholder="90210" required>
+          </div>
+        </div>
+      </fieldset>
+        <!--===================
+              Shipment Details
+        =====================-->
+      <fieldset class="panel">
+        <legend><span class="panel__icon">📦</span> Shipment Details</legend>
+        <div class="field-row field-row--details">
+          <div class="field">
+            <label for="pkg-type">Package Type</label>
+            <select id="pkg-type">
+              <option>Small Box</option>
+              <option>Medium Box</option>
+              <option>Large Box</option>
+              <option>Pallet</option>
+            </select>
+          </div>
+          <div class="field field--sm">
+            <label for="pkg-weight">Weight (lbs)</label>
+            <input type="number" id="pkg-weight" placeholder="0.0" min="0" step="0.1" value="0">
+          </div>
+          <div class="field field--xs">
+            <label for="pkg-l">L</label>
+            <input type="number" id="pkg-l" placeholder="0" min="0" value="0">
+          </div>
+          <div class="field field--xs">
+            <label for="pkg-w">W</label>
+            <input type="number" id="pkg-w" placeholder="0" min="0" value="0">
+          </div>
+          <div class="field field--xs">
+            <label for="pkg-h">H</label>
+            <input type="number" id="pkg-h" placeholder="0" min="0" value="0">
+          </div>
+        </div>
+      </fieldset>
+
+      <!--=================
+            Services Slection
+      ==================-->
+      <fieldset class="panel">
+        <legend><span class="panel__icon">✂️</span> Service Selection</legend>
+        <div class="service-options" role="radiogroup" aria-label="Service tier">
+          <label class="service-option is-selected">
+            <input type="radio" name="service" value="8" data-eta="3-5 business days" checked>
+            <span class="service-option__icon">🕒</span>
+            <span class="service-option__body">
+              <strong>Standard Shipping</strong>
+              <small>Estimated delivery: 3-5 business days</small>
+            </span>
+            <span class="service-option__price">$8.00</span>
+          </label>
+
+          <label class="service-option">
+            <input type="radio" name="service" value="24" data-eta="Next business day">
+            <span class="service-option__icon">⚡</span>
+            <span class="service-option__body">
+              <strong>Express Delivery</strong>
+              <small>Estimated delivery: Next business day</small>
+            </span>
+            <span class="service-option__price">$24.00</span>
+          </label>
+
+          <label class="service-option">
+            <input type="radio" name="service" value="85" data-eta="Same-day delivery (city limit)">
+            <span class="service-option__icon">🚀</span>
+            <span class="service-option__body">
+              <strong>Courier Priority</strong>
+              <small>Same-day delivery (City limit)</small>
+            </span>
+            <span class="service-option__price">$85.00</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="ship__form-error" id="form-error" role="alert"></div>
+    </form>
+
+    <!--================
+      Shipment Summary
+    =================-->
+
+    <aside class="ship__summary">
+      <div class="panel summary-panel">
+        <h3>Shipment Summary</h3>
+        <dl class="summary-list">
+          <div class="summary-row">
+            <dt>Base Rate</dt>
+            <dd id="sum-base">$8.00</dd>
+          </div>
+          <div class="summary-row">
+            <dt>Fuel Surcharge</dt>
+            <dd id="sum-fuel">$1.25</dd>
+          </div>
+          <div class="summary-row">
+            <dt>Insurance</dt>
+            <dd id="sum-insurance">$0.00</dd>
+          </div>
+        </dl>
+        <div class="summary-total">
+          <span>Estimated Total</span>
+          <strong id="sum-total">$9.25</strong>
+        </div>
+        <button type="submit" form="ship-form" class="btn btn--primary btn--block">Continue to Payment</button>
+        <p class="summary-note">Includes 24/7 real-time tracking and delivery notifications.</p>
+      </div>
+
+      <div class="secure-card">
+        <span class="secure-card__icon">🛡️</span>
+        <h4>Secure Logistics</h4>
+        <p>Every shipment is protected by enterprise-grade transit insurance.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<site-footer variant="shipping"></site-footer>
+
+<script src="components/header.js"></script>
+<script src="components/footer.js"></script>
+<script src="js/ship.js"></script>
+</body>
+</html>

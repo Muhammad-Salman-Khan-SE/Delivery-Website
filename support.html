@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — LogiSpeed</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="colors.css">
+<link rel="stylesheet" href="styles/header.css">
+<link rel="stylesheet" href="styles/footer.css">
+<link rel="stylesheet" href="styles/support.css">
+</head>
+<body>
+
+<site-header active="Support"></site-header>
+
+<main>
+  <!-- HERO / SEARCH -->
+  <section class="support-hero">
+    <span class="support-hero__badge"><span class="dot"></span> Average response time: 2 hours</span>
+    <h1>How Can We Help?</h1>
+    <p>Search our help center, browse a topic below, or reach a real person directly.</p>
+
+    <form class="support-search" id="support-search-form" novalidate>
+      <label for="support-search-input" class="sr-only">Search help articles</label>
+      <span class="support-search__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      </span>
+      <input id="support-search-input" type="text" placeholder="Search for help, e.g. &quot;change delivery address&quot;">
+      <button type="submit">Search</button>
+    </form>
+    <p class="support-search__msg" id="support-search-msg" role="status" aria-live="polite"></p>
+  </section>
+
+  <!-- HELP TOPICS -->
+  <section class="topics">
+    <div class="topics__grid">
+      <a href="#faq" class="topic-card" data-filter="tracking">
+        <span class="topic-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 0 20 15.3 15.3 0 0 1 0-20z"></path></svg>
+        </span>
+        <h3>Tracking Issues</h3>
+        <p>Status not updating, missing scans, delayed shipments.</p>
+      </a>
+
+      <a href="#faq" class="topic-card" data-filter="billing">
+        <span class="topic-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+        </span>
+        <h3>Billing &amp; Payments</h3>
+        <p>Invoices, refunds, surcharges, and payment methods.</p>
+      </a>
+
+      <a href="#faq" class="topic-card" data-filter="delivery">
+        <span class="topic-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 3h15v13H1z"></path><path d="M16 8h4l3 3v5h-7V8z"></path><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        </span>
+        <h3>Delivery Changes</h3>
+        <p>Reroute a package, update the address, or hold for pickup.</p>
+      </a>
+
+      <a href="#faq" class="topic-card" data-filter="account">
+        <span class="topic-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </span>
+        <h3>Account &amp; Access</h3>
+        <p>Login help, API keys, team members, and permissions.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="section__head">
+      <h2>Frequently Asked Questions</h2>
+      <p>Can't find what you're looking for? Reach out to the team below.</p>
+    </div>
+
+    <div class="faq__list" id="faq-list">
+      <div class="faq-item" data-topic="tracking">
+        <button class="faq-item__question" aria-expanded="false">
+          <span>Why hasn't my tracking status updated?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="faq-item__answer">
+          <p>Scans post whenever a package physically arrives at or leaves a facility, so status can sit still for several hours while it's in transit between hubs. If a shipment shows no movement for more than 24 hours, contact support and we'll investigate.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-topic="delivery">
+        <button class="faq-item__question" aria-expanded="false">
+          <span>Can I change the delivery address after pickup?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="faq-item__answer">
+          <p>Yes, up until the package is marked "Out for Delivery." Reroutes on Standard shipments may add 1-2 days; Express and Courier reroutes are typically same-day. Address changes can be requested from your shipment's tracking page.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-topic="billing">
+        <button class="faq-item__question" aria-expanded="false">
+          <span>How do refunds for late deliveries work?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="faq-item__answer">
+          <p>Express and Courier shipments that miss their guaranteed window are automatically refunded the shipping fee within 3-5 business days. Standard shipping does not carry a money-back guarantee, since its window is already a range.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-topic="billing">
+        <button class="faq-item__question" aria-expanded="false">
+          <span>What does the fuel surcharge cover?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="faq-item__answer">
+          <p>It's a variable line item tied to current fuel prices, applied as a percentage of the base rate across every tier. It's recalculated monthly and shown separately in your shipment summary rather than folded into the base price.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-topic="account">
+        <button class="faq-item__question" aria-expanded="false">
+          <span>How do I add teammates to my account?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="faq-item__answer">
+          <p>From your account settings, open "Team Members" and send an invite by email. Invited teammates can book and track shipments but can't edit billing details unless given admin access.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" data-topic="account">
+        <button class="faq-item__question" aria-expanded="false">
+          <span>Where do I find my API key?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="faq-item__answer">
+          <p>API keys live under Account Settings → Developer. Enterprise accounts get separate sandbox and production keys so you can test integrations without creating live shipments.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="faq__empty" id="faq-empty" hidden>No questions match that topic yet — try "Contact Support" below.</p>
+  </section>
+
+  <!-- CONTACT CHANNELS -->
+  <section class="contact">
+    <div class="section__head">
+      <h2>Still Need a Hand?</h2>
+      <p>Our support team covers every tier, every timezone.</p>
+    </div>
+
+    <div class="contact__grid">
+      <div class="contact-card">
+        <span class="contact-card__icon">💬</span>
+        <h3>Live Chat</h3>
+        <p>Fastest option for order-specific questions. Available 24/7 for Express &amp; Courier customers.</p>
+        <button type="button" class="btn btn--outline" data-contact="chat">Start a chat</button>
+      </div>
+
+      <div class="contact-card contact-card--dark">
+        <span class="contact-card__icon">📞</span>
+        <h3>Call Us</h3>
+        <p>Speak with a specialist for urgent freight or delivery issues.</p>
+        <a href="tel:+18005550142" class="btn btn--primary">+1 (800) 555-0142</a>
+      </div>
+
+      <div class="contact-card">
+        <span class="contact-card__icon">✉️</span>
+        <h3>Email Support</h3>
+        <p>Best for account, billing, or non-urgent requests. Typical reply within 2 hours.</p>
+        <a href="mailto:support@logispeed.com" class="btn btn--outline">support@logispeed.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<site-footer variant="support"></site-footer>
+
+<script src="components/header.js"></script>
+<script src="components/footer.js"></script>
+<script src="js/support.js"></script>
+</body>
+</html>
